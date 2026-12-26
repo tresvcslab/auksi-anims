@@ -5,7 +5,7 @@
 #
 # Deploy automatico: cada push a `main` (rama de produccion en Workers Builds).
 
-name = "flymecash-anims-v2"
+name = "auksi-anims"
 compatibility_date = "2026-07-07"
 
 # La ruta del dominio custom. Coexiste con el Custom Domain de la pestana Domains
